@@ -1,0 +1,199 @@
+.pageContainer {
+  background-color: var(--bg-dark);
+  min-height: 100vh;
+  color: var(--color-cream);
+  font-family: var(--font-body);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 10vw, 5rem);
+  font-weight: 400;
+  color: var(--color-cream);
+  text-transform: uppercase;
+  padding-top: 160px;
+  padding-bottom: 40px;
+  margin: 0;
+}
+
+.gridSection {
+  padding-top: 60px;
+  padding-bottom: 120px;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px 24px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.emptyIcon {
+  font-size: 2.5rem;
+  margin-bottom: 24px;
+  display: block;
+}
+
+.emptyTitle {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+  color: var(--color-cream);
+}
+
+.shopLink {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+  background: transparent;
+  padding: 12px 36px;
+  border-radius: 0;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.shopLink:hover {
+  background-color: var(--color-gold);
+  color: var(--bg-dark);
+}
+
+/* Card overrides for Wishlist */
+.card {
+  position: relative;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  border: none;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--bg-card);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform var(--transition-slow);
+}
+
+.card:hover .image {
+  transform: scale(1.04);
+}
+
+.cardBody {
+  padding: 16px 0 0 0;
+  display: grid;
+  gap: 8px;
+  flex: 1;
+}
+
+.category {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-blush);
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.cardTitle a {
+  color: var(--color-cream);
+  transition: color var(--transition-fast);
+}
+
+.cardTitle a:hover {
+  color: var(--color-gold);
+}
+
+.price {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: var(--color-cream);
+}
+
+.actionButton {
+  width: 100%;
+  border-radius: 0;
+  padding: 11px 0;
+  background: transparent;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all var(--transition-fast);
+}
+
+.actionButton:hover {
+  background: var(--color-gold);
+  color: var(--bg-dark);
+}
+
+.removeButton {
+  width: 100%;
+  border-radius: 0;
+  padding: 11px 0;
+  background: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: all var(--transition-fast);
+}
+
+.removeButton:hover {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+/* Responsive Grid Layouts */
+@media (min-width: 640px) {
+  .productGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .productGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 64px 32px;
+  }
+}

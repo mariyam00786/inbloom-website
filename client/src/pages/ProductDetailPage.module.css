@@ -1,0 +1,353 @@
+.pageContainer {
+  background-color: var(--bg-dark);
+  min-height: 100vh;
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.breadcrumb {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.65rem;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+  margin-bottom: 24px;
+}
+
+.breadcrumb a {
+  color: var(--color-muted);
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.layoutGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+/* Image Gallery Section (LEFT 55% on desktop) */
+.gallerySection {
+  width: 100%;
+}
+
+.mainImageWrapper {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--bg-card);
+  position: relative;
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbnailStrip {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  overflow-x: auto;
+}
+
+.thumbnailButton {
+  flex: 0 0 calc(25% - 9px);
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  background-color: var(--bg-card);
+  padding: 0;
+  cursor: pointer;
+  transition: border-color var(--transition-fast);
+}
+
+.thumbnailButtonActive {
+  border: 1px solid var(--color-gold);
+}
+
+.thumbnailImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Product Info Section (RIGHT 45% on desktop) */
+.infoSection {
+  position: relative;
+}
+
+.stickyPanel {
+  position: relative;
+}
+
+.categoryLabel {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-blush);
+  margin-bottom: 8px;
+}
+
+.productName {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 400;
+  color: var(--color-cream);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 1.1rem;
+  color: var(--color-cream);
+  margin-bottom: 24px;
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--color-border);
+  margin: 24px 0;
+}
+
+.description {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.85rem;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  color: var(--color-muted);
+  margin-bottom: 24px;
+}
+
+/* Size Options */
+.optionsTitle {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  margin-bottom: 12px;
+}
+
+.optionsList {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.optionPill {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  padding: 10px 20px;
+  border: 1px solid var(--color-border);
+  color: var(--color-cream);
+  background: transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.optionPillActive {
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+}
+
+/* Purchase Group */
+.purchaseGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.quantityStepper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  width: fit-content;
+}
+
+.stepperBtn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-cream);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.stepperValue {
+  width: 40px;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-cream);
+}
+
+.addToCartBtn {
+  width: 100%;
+  padding: 14px 28px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+  background: transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.addToCartBtn:hover {
+  background-color: var(--color-gold);
+  color: var(--bg-dark);
+}
+
+/* Wishlist Trigger */
+.wishlistBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin: 16px auto;
+  transition: color var(--transition-fast);
+}
+
+.wishlistBtn:hover {
+  color: var(--color-gold);
+}
+
+.wishlistIcon {
+  color: var(--color-gold);
+}
+
+/* Delivery Info Rows */
+.deliveryRows {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.deliveryRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.deliveryIcon {
+  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Loading & Error States */
+.loadingContainer, .errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  background-color: var(--bg-dark);
+  color: var(--color-cream);
+  text-align: center;
+  padding: 20px;
+}
+
+.loadingSpinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-gold);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.errorTitle {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.errorSub {
+  color: var(--color-muted);
+  margin-bottom: 24px;
+}
+
+.shopLink {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  transition: all var(--transition-fast);
+}
+
+.shopLink:hover {
+  background-color: var(--color-gold);
+  color: var(--bg-dark);
+}
+
+/* Desktop Styles */
+@media (min-width: 1024px) {
+  .layoutGrid {
+    grid-template-columns: 55% 45%;
+    gap: 48px;
+  }
+
+  .stickyPanel {
+    position: sticky;
+    top: 140px;
+  }
+
+  .purchaseGroup {
+    flex-direction: row;
+  }
+
+  .addToCartBtn {
+    flex: 1;
+  }
+
+  .wishlistBtn {
+    margin: 16px 0;
+  }
+}

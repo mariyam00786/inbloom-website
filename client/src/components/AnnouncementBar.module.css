@@ -1,0 +1,42 @@
+.announcementBar {
+  background-color: var(--bar-bg);
+  border-bottom: 1px solid var(--bar-border);
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+.text {
+  font-family: 'Jost', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bar-text);
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .announcementBar {
+    height: 36px;
+    padding: 0 16px;
+  }
+
+  .text {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+  }
+}
+
+@media (max-width: 480px) {
+  .announcementBar {
+    height: 32px;
+  }
+
+  .text {
+    font-size: 0.65rem;
+  }
+}

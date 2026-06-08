@@ -1,0 +1,141 @@
+.pageContainer {
+  background-color: var(--bg-dark);
+  min-height: 100vh;
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  padding-top: 160px;
+  padding-bottom: 120px;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 10vw, 5rem);
+  font-weight: 400;
+  color: var(--color-cream);
+  text-transform: uppercase;
+  margin-bottom: 60px;
+  margin-top: 0;
+}
+
+.layoutGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 80px;
+}
+
+/* Info Column */
+.infoColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.infoBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.infoLabel {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-blush);
+  font-weight: 300;
+}
+
+.infoValue {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: var(--color-cream);
+  margin: 0;
+}
+
+.infoLink {
+  color: var(--color-gold);
+  transition: color var(--transition-fast);
+}
+
+.infoLink:hover {
+  color: var(--color-cream);
+}
+
+/* Form Column */
+.formColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-blush);
+  margin-bottom: 8px;
+  font-weight: 300;
+}
+
+.input {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-cream);
+  background-color: transparent !important;
+  border: none;
+  border-bottom: 1px solid var(--color-gold);
+  border-radius: 0;
+  padding: 8px 0;
+  outline: none;
+  width: 100%;
+  transition: border-color var(--transition-fast);
+}
+
+.input:focus {
+  border-bottom-color: var(--color-cream);
+}
+
+.textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.submitBtn {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+  background: transparent;
+  padding: 14px 40px;
+  border-radius: 0;
+  cursor: pointer;
+  width: fit-content;
+  transition: all var(--transition-fast);
+  align-self: flex-start;
+}
+
+.submitBtn:hover {
+  background-color: var(--color-gold);
+  color: var(--bg-dark);
+}
+
+@media (min-width: 768px) {
+  .layoutGrid {
+    grid-template-columns: 40% 60%;
+    gap: 80px;
+  }
+}

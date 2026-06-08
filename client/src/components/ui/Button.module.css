@@ -1,0 +1,82 @@
+.button {
+  font-family: var(--font-body);
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: all var(--transition-fast);
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Size variants */
+.sm {
+  padding: 8px 20px;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+}
+
+.md {
+  padding: 14px 48px;
+  font-size: 0.75rem;
+}
+
+.lg {
+  padding: 18px 56px;
+  font-size: 0.8rem;
+}
+
+/* Button variants */
+.outlined {
+  background-color: var(--color-btn-bg);
+  border: 1px solid var(--color-btn-border);
+  color: var(--color-btn-text);
+}
+
+.outlined:hover:not(.disabled) {
+  background-color: var(--color-btn-hover-bg);
+  color: var(--color-btn-hover-text);
+  border-color: var(--color-btn-hover-bg);
+}
+
+.text {
+  background-color: transparent;
+  border: none;
+  color: var(--color-cream);
+  opacity: 0.7;
+  padding: 8px 0;
+}
+
+.text:hover:not(.disabled) {
+  color: var(--color-gold);
+  opacity: 1;
+}
+
+.filled {
+  background-color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+  color: var(--bg-dark);
+}
+
+.filled:hover:not(.disabled) {
+  background-color: transparent;
+  color: var(--color-gold);
+}
+
+/* Full width */
+.fullWidth {
+  width: 100%;
+}
+
+/* Disabled state */
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Focus state */
+.button:focus {
+  outline: 1px solid var(--color-gold);
+  outline-offset: 2px;
+}
