@@ -37,12 +37,12 @@ export const Hero = () => {
           className={styles.videoBg}
         >
           <source
-            src="https://inbloom.ae/wp-content/uploads/2025/04/yellow-rose-flowers-on-water-surface-waves-water-s-2025-03-31-20-15-29-utc-1.mp4"
+            src="/assets/hero-video.mp4"
             type="video/mp4"
           />
           {/* Fallback image if video fails to load */}
           <img
-            src="https://inbloom.ae/wp-content/uploads/IMG_2875-scaled.webp"
+            src="/assets/media__1780936001098.jpg"
             alt="Luxury preserved flowers"
           />
         </video>

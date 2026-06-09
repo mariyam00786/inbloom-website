@@ -5,14 +5,14 @@ import { Badge } from '../ui';
 import styles from './NewArrivals.module.css';
 
 const PRODUCTS = [
-  { name: 'Lana – Serotonin', category: 'Signature Collection', price: 2460, img: 'https://images.unsplash.com/photo-1490750967868-88df5691cc6e?w=400&h=500&fit=crop&q=85', badge: 'IN STOCK' },
-  { name: 'Luna Rosewood', category: 'Interior Vase Bouquets', price: 1890, img: 'https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=400&h=500&fit=crop&q=85', badge: 'IN STOCK' },
-  { name: 'Aria Blush Box', category: 'Flower Boxes', price: 980, img: 'https://images.unsplash.com/photo-1559181567-c3190ca9be46?w=400&h=500&fit=crop&q=85', badge: 'IN STOCK' },
-  { name: 'Eternal Pearl Vase', category: 'Interior Statement Pieces', price: 3200, img: 'https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=500&fit=crop&q=85', badge: 'IN STOCK' },
-  { name: 'Celeste Ivory', category: 'Seasonal Collections', price: 750, img: 'https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=400&h=500&fit=crop&q=85', badge: 'IN STOCK' },
-  { name: 'Velvet Dusk Box', category: 'Signature Collection', price: 1650, img: 'https://images.unsplash.com/photo-1461882191936-87f88ed8fe5d?w=400&h=500&fit=crop&q=85', badge: 'IN STOCK' },
-  { name: 'Rose Noir Hatbox', category: 'Flower Boxes', price: 1200, img: 'https://images.unsplash.com/photo-1548460218-ac67b124fe54?w=400&h=500&fit=crop&q=85', badge: 'IN STOCK' },
-  { name: 'Botanica Wedding Set', category: 'Wedding Flowers', price: 4500, img: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=500&fit=crop&q=85', badge: 'IN STOCK' },
+  { name: 'Lana – Serotonin', category: 'Signature Collection', price: 2460, img: '/assets/media__1780939602251.jpg', badge: 'IN STOCK' },
+  { name: 'Luna Rosewood', category: 'Interior Vase Bouquets', price: 1890, img: '/assets/media__1780939891148.jpg', badge: 'IN STOCK' },
+  { name: 'Aria Blush Box', category: 'Flower Boxes', price: 980, img: '/assets/media__1780940029013.jpg', badge: 'IN STOCK' },
+  { name: 'Eternal Pearl Vase', category: 'Interior Statement Pieces', price: 3200, img: '/assets/media__1780942894992.jpg', badge: 'IN STOCK' },
+  { name: 'Celeste Ivory', category: 'Seasonal Collections', price: 750, img: '/assets/media__1780944361485.jpg', badge: 'IN STOCK' },
+  { name: 'Velvet Dusk Box', category: 'Signature Collection', price: 1650, img: '/assets/media__1780944456956.jpg', badge: 'IN STOCK' },
+  { name: 'Rose Noir Hatbox', category: 'Flower Boxes', price: 1200, img: '/assets/media__1780973919151.jpg', badge: 'IN STOCK' },
+  { name: 'Botanica Wedding Set', category: 'Wedding Flowers', price: 4500, img: '/assets/media__1780974907419.jpg', badge: 'IN STOCK' },
 ];
 
 export const NewArrivals = () => {
