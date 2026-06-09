@@ -37,12 +37,12 @@ export const Hero = () => {
           className={styles.videoBg}
         >
           <source
-            src="https://cdn.coverr.co/videos/coverr-pink-roses-close-up-7680/1080p.mp4"
+            src="https://inbloom.ae/wp-content/uploads/2025/04/yellow-rose-flowers-on-water-surface-waves-water-s-2025-03-31-20-15-29-utc-1.mp4"
             type="video/mp4"
           />
           {/* Fallback image if video fails to load */}
           <img
-            src="https://images.unsplash.com/photo-1487530811015-780bac2f59c3?w=1600&q=90"
+            src="https://inbloom.ae/wp-content/uploads/IMG_2875-scaled.webp"
             alt="Luxury preserved flowers"
           />
         </video>
